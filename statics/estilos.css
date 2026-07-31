@@ -1,0 +1,47 @@
+body{
+    background-color: lightblue;
+    color: rgb(21, 16, 17);
+    font-family:'Times New Roman', Times, serif ;
+    font-size: 25px;
+}
+h1{
+    color: rgb(9, 4, 14);
+    text-align: center;
+    text-size-adjust: 15px;
+}
+h2{
+    color:rgb(60, 59, 60) ;
+}
+h3{
+    color:rgb(66, 70, 145)
+}
+
+p{
+ background-color: rgb(131, 179, 195);
+ color: rgb(34, 19, 19);
+ font-size: 600;
+}
+
+
+/*estilos de la foto y el texto /*
+/* Pone imagen y texto uno al lado del otro */
+.contenedor-foto-texto {
+    display: flex;
+    align-items: flex-start; /* Alinea por arriba */
+    gap: 26px; /* Espacio entre foto y letras */
+    margin: 20px;
+}
+
+/* Tamaño de tu imagen */
+.foto-lado {
+    width: 170px; /* Ajusta a lo que quieras */
+    height: auto;
+    border-radius: 25px;
+    margin-top: 100px;
+}
+
+/* El texto ocupa el resto del espacio */
+.texto-al-lado {
+    flex: 1;
+    line-height: 1.5; /* Deja espaciado cómodo entre líneas */
+}
