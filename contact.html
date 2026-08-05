@@ -12,14 +12,37 @@
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
     </script>
 
-    <link rel="stylesheet" href="estilos.css">
+    <style>
+        /* Estilos personalizados para darle más personalidad */
+        .hobby-card {
+            background-color: #f8f9fa;
+            border-radius: 1rem;
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease;
+        }
+        .hobby-card:hover {
+            transform: translateY(-5px);
+        }
+        .contact-icon {
+            font-size: 2.5rem;
+            color: #0d6efd;
+            margin-bottom: 1rem;
+        }
+        .social-link {
+            transition: all 0.3s ease;
+        }
+        .social-link:hover {
+            transform: scale(1.1);
+            color: #0a58ca !important;
+        }
+    </style>
 </head>
 <body>
 
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
         <div class="container-fluid">
             <a class="navbar-brand fw-bold" href="#">Mi página web</a>
-            <div class="navbar-nav">
+            <div class="navbar-nav gap-2">
                 <a class="btn btn-outline-light" href="index.html">Inicio</a>
                 <a class="btn btn-outline-light" href="peliculas.html">Películas Favoritas</a>
                 <a class="btn btn-outline-light" href="hobbies.html">Pasatiempos</a>
@@ -30,14 +53,18 @@
     </nav>
 
     <main class="container my-5">
-        <div class="hobby-card text-center p-5">
-            <h2 class="mb-4 fw-bold"> CONTACTO</h2>
-            <p class="texto-claro mb-3">Puedes escribirme a:</p>
-            <p class="fs-5">
-                <a href="mailto:joselyn.santo2892@utc.edu.ec" class="text-primary fw-bold text-decoration-none">joselyn.santo2892@utc.edu.ec</a>
-            </p>
-        </div>
-    </main>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="hobby-card text-center p-5">
+                    <h2 class="mb-4 fw-bold text-uppercase"> CONTACTO</h2>
+                    <p class="texto-claro mb-4 fs-5">¿Quieres ponerte en contacto conmigo? escribeme por aqui</p>
+                    
+                    <div class="mb-4">
+                        <h5 class="fw-semibold mb-2">Correo electrónico:</h5>
+                        <p class="fs-5">
+                            <a href="mailto:joselyn.santo2892@utc.edu.ec" class="text-primary fw-bold text-decoration-none">joselyn.santo2892@utc.edu.ec</a>
+                        </p>
+                    </div>
 
 </body>
 </html>
