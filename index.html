@@ -1,31 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
-    
-<head> 
-     <meta charset="UTF-8">
-         <title>Mi pagina web</title>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi página web</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+
     <link rel="stylesheet" href="statics/estilos.css">
 </head>
-<body> 
-    <center>
-    <h1> HELLO WORLD</h1>
-    <h2>TODAY I'LL SHARE A LITTLE ABOUT MYSELF</h2>
-    <nav>
-        <a href="introduction.html" style="margin:0 10px;">Introduction</a> - 
-        <a href="hobbies.html" style="margin:0 10px;">My Hobbies</a> - 
-        <a href=goals.html" style="margin:o 10px;">Goals</a> -
-        <a href="contact.html" style="margin:0 10px;" >Contact</a> 
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark" style="background-color: #2D3142;">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Mi página web</a>
+            <div class="navbar-nav">
+                <a class="btn btn-outline-light me-2" href="index.html">Index</a>
+                <a class="btn btn-outline-light me-2" href="peliculas.html">Peliculas Favoritas</a>
+                <a class="btn btn-outline-light me-2" href="hobbies.html">Hobbies</a>
+                <a class="btn btn-outline-light me-2" href="goals.html">Goals</a>
+                <a class="btn btn-outline-light" href="contacto.html">Contacto</a>
+            </div>
+        </div>
     </nav>
 
-    <img src="imagenes/pre.jpeg " alt="Mi foto" width="350">
-    <p style="font-size: 35px;"> HELLO  
-    <h1>    
-        Let me introduce myself, my name is Joselyn Santo. I am currently 20 years 
-        old and am studying Software Engineering. I hope you enjoy this page; 
-        it is just a brief biography of my life, covering my hobbies and the goals 
-        I have in mind. I won't take up any more of your time I hope you like it.
-    <p style="font-size: 30px;"> THANK YOU
-    </h1>
-     </center>
+    <header class="fondo-azul-suave text-white text-center py-5">
+        <div class="container">
+            <h1 class="display-4">Hola Mundo</h1>
+            <h2 class="lead">Bienvenido a mi página web</h2>
+            <h3 class="lead">MIi nombre es Joselyn</h3>
+            <h4 class="lead">Estoy aprendiendo a programar</h4>
+            <h5 class="text-light">Explora mis proyectos y espero que te guste </h5>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <div class="row align-items-center g-4">
+            <div class="col-md-6 text-start">
+                <h3>Sobre mí</h3>
+                <p>
+                    Me llamo Joselyn Santo, vivo en Latacunga, Cotopaxi. tengo 20 años y estudio Ingeniería de Software y 
+                    hoy me toco realizar una página que me describiera un poco de mi </p>
+                <p class="texto-claro">
+                    En esta página te cuento un poco sobre mis gustos, mis metas y todo lo que me hace feliz.
+                </p>
+                <button class="btn btn-outline-primary mt-3" onclick="mostrarOcultar()">
+                    Ocultar / Mostrar foto
+                </button>
+            </div>
+
+            <div class="col-md-6 text-center">
+                <div id="caja-foto" class="foto-blanca d-inline-block">
+                    <img src="imagenes/pre.jpeg" alt="Mi foto" class="img-fluid rounded shadow" width="450">
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        function mostrarOcultar() {
+            const caja = document.getElementById('caja-foto');
+            caja.classList.toggle('oculto');
+        }
+    </script>
 </body>
 </html>

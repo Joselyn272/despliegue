@@ -1,47 +1,106 @@
-body{
-    background-color: lightblue;
-    color: rgb(21, 16, 17);
-    font-family:'Times New Roman', Times, serif ;
-    font-size: 25px;
-}
-h1{
-    color: rgb(9, 4, 14);
-    text-align: center;
-    text-size-adjust: 15px;
-}
-h2{
-    color:rgb(60, 59, 60) ;
-}
-h3{
-    color:rgb(66, 70, 145)
+/* === RESET GENERAL === */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-p{
- background-color: rgb(131, 179, 195);
- color: rgb(34, 19, 19);
- font-size: 600;
+/* === COLOR PARA LA FRANJA SUPERIOR === */
+.fondo-azul-suave {
+    background-color: #8697CB;
 }
 
-
-/*estilos de la foto y el texto /*
-/* Pone imagen y texto uno al lado del otro */
-.contenedor-foto-texto {
+/* === FONDO GENERAL Y LETRA PARA TODA LA PÁGINA === */
+body {
+    background-color: #E3E7F5;
+    font-family: Arial, sans-serif;
+    color: #2D3142;
+    font-size: 16px;
+    min-height: 100vh;
     display: flex;
-    align-items: flex-start; /* Alinea por arriba */
-    gap: 26px; /* Espacio entre foto y letras */
-    margin: 20px;
+    flex-direction: column;
 }
 
-/* Tamaño de tu imagen */
-.foto-lado {
-    width: 170px; /* Ajusta a lo que quieras */
-    height: auto;
-    border-radius: 25px;
-    margin-top: 100px;
+.texto-claro {
+    color: #4A4E69;
 }
 
-/* El texto ocupa el resto del espacio */
-.texto-al-lado {
+/* === FONDO BLANCO PARA TU FOTO DEL INDEX === */
+.foto-blanca {
+    background-color: #ffffff;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+/* === PARA QUE EL BOTÓN FUNCIONE === */
+.oculto {
+    display: none !important;
+}
+
+/* === TAMAÑO IGUAL PARA TODAS LAS IMÁGENES DE PELÍCULAS === */
+.imagen-uniforme {
+    width: 200px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* === BLOQUES ORDENADOS EN PELÍCULAS === */
+.bloque-pelicula {
+    background-color: #ffffff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    margin-bottom: 2rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* === TÍTULOS CON COLOR Y ALINEACIÓN UNIFORME === */
+h1 {
+    color: #2D3142;
+    text-align: center;
+}
+h2 {
+    color: #4A4E69;
+}
+h3 {
+    color: #8697CB;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+/* === ESTILOS DE TARJETAS (PASATIEMPOS / METAS) ADAPTADOS A TU DISEÑO === */
+main {
     flex: 1;
-    line-height: 1.5; /* Deja espaciado cómodo entre líneas */
+    padding: 1.5rem 1rem;
+}
+
+.hobby-card {
+    padding: 1.5rem;
+    background: #ffffff;
+    border-radius: 0.75rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: transform 0.2s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.hobby-card:hover {
+    transform: translateY(-3px);
+}
+
+.hobby-img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.navbar-nav a {
+    margin: 0 0.2rem;
 }

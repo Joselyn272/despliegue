@@ -1,76 +1,120 @@
 <!DOCTYPE html>
 <html lang="es">
-    <head> 
-         <meta charset="UTF-8">
-        <title>Mi pagina web</title> 
-        <link rel="stylesheet" href="statics/estilos.css"> 
-    </head> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Pasatiempos - Mi página web</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous">
+    </script>
+
+    <style>
+        body {
+            background-color: #c3d5e7;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        main {
+            flex: 1;
+            padding: 2rem 1rem;
+        }
+        .hobby-card {
+            padding: 1.5rem;
+            background: rgb(241, 240, 245);
+            border-radius: 1rem;
+            box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            height: 100%;
+        }
+        .hobby-card:hover {
+            transform: translateY(-5px);
+        }
+        .hobby-img {
+            border-radius: 0.75rem;
+            object-fit: cover;
+            margin-bottom: 1rem;
+            width: 100%;
+            max-width: 350px;
+        }
+        .navbar-nav a {
+            margin: 0 0.25rem;
+        }
+    </style>
+</head>
 <body>
-    <h1>LO QUE MAS ME GUSTA HACER</h1> 
-    <nav> 
-        <center>
-        <a href="index.html" style="margin:0 10px;">Index</a> - 
-        <a href="introduction.html" style="margin:0 10px;">Introduction</a> - 
-        <a href="hobbies.html" style="margin:0 10px;">My Hobbies</a> - 
-        <a href="goals.html"style="margin:0 10px;">Goals</a> -
-        <a href="contact.html" style="margin:0 10px;" >Contact</a> 
-        </center>
-    </nav> 
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark shadow">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold" href="#">Mi página web</a>
+            <div class="navbar-nav">
+                <a class="btn btn-outline-light" href="index.html">Inicio</a>
+                <a class="btn btn-outline-light" href="peliculas.html">Películas Favoritas</a>
+                <a class="btn btn-outline-light active" href="hobbies.html">Pasatiempos</a>
+                <a class="btn btn-outline-light" href="goals.html">Metas</a>
+                <a class="btn btn-outline-light" href="contact.html">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
     <main>
-        <center>
-        <h3>
-            Amo escuchar musica
-        </h3>
-        <img src="https://png.pngtree.com/thumb_back/fw800/background/20251022/pngtree-a-girl-wearing-headphones-sitting-on-the-edge-of-building-with-image_19950204.webp"
-        alt="Imagen de inicio"width="350">
-        </center>
-        Sí escribe todo lo que quieras poner sobre tus metas, por ejemplo
-        Terminar mis estudios, aprender más de programación, viajar, ayudar 
-        a mi familia y cumplir cada uno de mis sueños poco a pocoAquí escribe todo lo que quieras poner sobre tus metas, por ejemplo
-        Terminar mis estudios, aprender más de programación, viajar, ayudar 
-        a mi familia y cumplir cada uno de mis sueños poco a poco
-        Aquí escribe todo lo que quieras poner sobre tus metas, por ejemplo
-        Terminar mis estudios, aprender más de programación, viajar, ayudar 
-        a mi familia y cumplir cada uno de mis sueños poco a pocoAquí escribe todo lo que quieras poner sobre tus metas, por ejemplo
-        Terminar mis estudios, aprender más de programación, viajar, ayudar 
-        a mi familia y cumplir cada uno de mis sueños poco a pocov
-        
-        <center>
-        <h3>
-            Amo dibujar
-        </h3>
-        <img src="https://i.pinimg.com/1200x/eb/50/02/eb5002adb0ba8abd48d7d6105d69e4c2.jpg"
-        alt="segunda imagen " width="350">
-        </center>
-        dibujar Aquí escribe todo lo que quieras poner sobre tus metas, por ejemplo
-        Terminar mis estudios, aprender más de programación, viajar, ayudar 
-        a mi familia y cumplir cada uno de mis sueños poco a pocoAquí escribe todo lo que quieras poner sobre tus metas, por ejemplo
-        Terminar mis estudios, aprender más de programación, viajar, ayudar 
-        a mi familia y cumplir cada uno de mis sueños poco a poco
-        Aquí escribe todo lo que quieras poner sobre tus metas, por ejemplo
-        Terminar mis estudios, aprender más de programación, viajar, ayudar 
-        a mi familia y cumplir cada uno de mis sueños poco a pocoAquí escribe todo lo que quieras poner sobre tus metas, por ejemplo
-        Terminar mis estudios, aprender más de programación, viajar, ayudar 
-        a mi familia y cumplir cada uno de mis sueños poco a pocov  
-    </p>
-        <center>
-        <h3>
-            Bailar Danza en una Agrupación: Mashi Danza
-        </h3>
-        <img src="imagenes/danza.jpeg"
-         alt="segunda imagen " width="350">
-         </center>
-        Ya bailo mas de 3 años ez una experiencia muy bonita Aquí escribe todo lo que quieras poner sobre tus metas, por ejemplo
-        Terminar mis estudios, aprender más de programación, viajar, ayudar 
-        a mi familia y cumplir cada uno de mis sueños poco a pocoAquí escribe todo lo que quieras poner sobre tus metas, por ejemplo
-        Terminar mis estudios, aprender más de programación, viajar, ayudar 
-        a mi familia y cumplir cada uno de mis sueños poco a poco
-        Aquí escribe todo lo que quieras poner sobre tus metas, por ejemplo
-        Terminar mis estudios, aprender más de programación, viajar, ayudar 
-        a mi familia y cumplir cada uno de mis sueños poco a pocoAquí escribe todo lo que quieras poner sobre tus metas, por ejemplo
-        Terminar mis estudios, aprender más de programación, viajar, ayudar 
-        a mi familia y cumplir cada uno de mis sueños poco a pocov 
-    
+        <div class="container">
+            <h2 class="text-center mb-5 fw-bold text-dark">Mis Pasatiempos</h2>
+
+            <!-- Filas con 2 columnas -->
+            <div class="row g-4 justify-content-center">
+                
+                <!-- Música -->
+                <div class="col-md-5 col-sm-7">
+                    <div class="hobby-card text-center">
+                        <h3 class="mb-3 text-primary"> Amo escuchar música</h3>
+                        <img src="https://png.pngtree.com/thumb_back/fw800/background/20251022/pngtree-a-girl-wearing-headphones-sitting-on-the-edge-of-building-with-image_19950204.webp"
+                            alt="Escuchando música" class="hobby-img img-fluid">
+                        <p class="text-muted">Escucho musica de todos los tipos no tengo ninguna en especial.</p>
+                    </div>
+                </div>
+
+                <!-- Dibujo -->
+                <div class="col-md-5 col-sm-10">
+                    <div class="hobby-card text-center">
+                        <h3 class="mb-3 text-primary"> Amo dibujar</h3>
+                        <img src="https://i.pinimg.com/1200x/eb/50/02/eb5002adb0ba8abd48d7d6105d69e4c2.jpg"
+                            alt="Dibujo" class="hobby-img img-fluid">
+                        <p class="text-muted">Es mi forma de expresarme y dejar volar mi imaginación.</p>
+                    </div>
+                </div>
+
+                <!-- Danza -->
+                <div class="col-md-5 col-sm-10">
+                    <div class="hobby-card text-center">
+                        <h3 class="mb-3 text-primary">Bailo en la Agrupación: Mashi Danza</h3>
+                        <img src="imagenes/danza.jpeg"
+                            alt="Presentación de danza" class="hobby-img img-fluid"
+                            onerror="this.src='https://via.placeholder.com/350x200?text=Imagen+no+disponible'">
+                        <p class="text-muted">Ya llevo más de 3 años bailando, es una experiencia muy bonita y llena de aprendizajes.</p>
+                    </div>
+                </div>
+
+                <!-- Familia -->
+                <div class="col-md-5 col-sm-10">
+                    <div class="hobby-card text-center">
+                        <h3 class="mb-3 text-primary">Amo pasar con mi novio </h3>
+                        <img src="imagenes/amor.jpeg"
+                            alt="Presentación de danza" class="hobby-img img-fluid"
+                            onerror="this.src='https://via.placeholder.com/350x200?text=Imagen+no+disponible'">
+                        <p class="text-muted">Amo compartir con mi novio, me la pse bien ya que me hace feliz,
+                            está conmigo en las buenas y las malas y es lo mejor que me paso ya que baila danza conmigo, y es hermoso compartir el escenario con el, 
+                            aunque me hace enojar pero siempre esta conmigo, se preocupa, me cuida.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
     </main>
+
 </body>
 </html>
